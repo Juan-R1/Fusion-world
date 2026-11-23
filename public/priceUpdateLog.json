@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "runAt": "2026-11-23T15:49:24.469Z",
+      "mode": "rotation",
+      "group": "C",
+      "sets": [
+        "FB07",
+        "FB08",
+        "FB09"
+      ],
+      "fetched": 367,
+      "merged": 1157
+    },
+    {
       "runAt": "2026-11-16T13:29:24.882Z",
       "mode": "rotation",
       "group": "B",
@@ -131,28 +143,16 @@
       ],
       "fetched": 420,
       "merged": 1157
-    },
-    {
-      "runAt": "2026-08-31T11:31:10.047Z",
-      "mode": "rotation",
-      "group": "C",
-      "sets": [
-        "FB07",
-        "FB08",
-        "FB09"
-      ],
-      "fetched": 367,
-      "merged": 1156
     }
   ],
-  "lastRunAt": "2026-11-16T13:29:24.882Z",
+  "lastRunAt": "2026-11-23T15:49:24.469Z",
   "lastMode": "rotation",
-  "lastGroup": "B",
+  "lastGroup": "C",
   "lastRefreshedSets": [
-    "FB04",
-    "FB05",
-    "FB06"
+    "FB07",
+    "FB08",
+    "FB09"
   ],
-  "lastFetchedCount": 370,
+  "lastFetchedCount": 367,
   "lastMergedCount": 1157
 }
